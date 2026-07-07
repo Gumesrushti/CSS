@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #96b4c0;
+}
+
+.road{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+.NAME{
+    font-size: 70px;
+    position: absolute;
+    left: -80px;
+    bottom: 10px;
+    animation: moveNAME 8s linear infinite;
+}
+
+@keyframes moveNAME{
+    from{
+        left: -80px;
+    }
+
+    to{
+        left: 100%;
+    }
+}
